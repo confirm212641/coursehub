@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup | CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="signup">
+  <header class="topbar glass">
+    <a href="index.html" class="brand"><img src="images/coursehub_round.png" alt="CourseHub logo" class="brand-logo" /><span>CourseHub</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="center-wrap">
+    <form id="signupForm" class="auth-card glass">
+      <h1>Create Account</h1>
+      <p>Sign up to unlock all courses.</p>
+
+      <label>Name</label>
+      <input type="text" name="name" placeholder="Enter your full name" required />
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required />
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Minimum 8 characters" required />
+      <p class="helper">Use at least 8 characters with one letter and one number.</p>
+
+      <label>Confirm Password</label>
+      <input type="password" name="confirmPassword" placeholder="Re-enter password" required />
+
+      <button type="submit" class="btn">Create Account</button>
+      <p class="helper">Already have an account? <a href="login.html">Login</a></p>
+      <p id="signupMessage" class="status"></p>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

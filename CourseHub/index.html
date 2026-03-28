@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyBridge | Find the Best Study Courses Easily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <header class="topbar glass">
+    <a href="index.html" class="brand"><img src="images/coursehub_round.png" alt="CourseHub logo" class="brand-logo" /><span>CourseHub</span></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="admin.html">Admin</a>
+      <a href="login.html" data-auth="logged-out">Login</a>
+      <a href="signup.html" class="btn btn-small" data-auth="logged-out">Sign Up</a>
+      <button class="btn btn-small btn-ghost hidden" id="logoutBtn" data-auth="logged-in">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tag">Learn smarter</p>
+        <h1>Find the Best Study Courses Easily</h1>
+        <p class="subtitle">Discover curated courses from beginner to advanced level and access trusted course links in one smooth flow.</p>
+        <div class="hero-actions">
+          <a href="courses.html" class="btn">Browse Courses</a>
+          <a href="signup.html" class="btn btn-ghost">Create Account</a>
+        </div>
+      </div>
+      <div class="hero-card glass">
+        <h3>Why students choose StudyBridge</h3>
+        <ul>
+          <li>Fast course discovery</li>
+          <li>Clean and focused explanations</li>
+          <li>Secure login required for full access</li>
+          <li>One-click course link copy</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Featured Courses</h2>
+        <p>Handpicked paths to build real skills.</p>
+      </div>
+      <div id="featuredCourses" class="courses-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h4>StudyBridge</h4>
+      <p>Connect, learn, and grow.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="login.html">Login</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>support@studybridge.io</p>
+      <p>+91 90000 12345</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

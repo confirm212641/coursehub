@@ -1,0 +1,642 @@
+[
+  {
+    "id": "web-dev-mastery",
+    "title": "Complete Web Development Mastery",
+    "category": "Web Development",
+    "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Learn HTML, CSS, and JavaScript from foundations.",
+      "Understand responsive design for mobile and desktop.",
+      "Build real-world UI components and layouts.",
+      "Use modern JS patterns and DOM manipulation.",
+      "Deploy a complete frontend project confidently."
+    ],
+    "details": "This course takes you from the absolute basics of web development to building polished, responsive websites. You will understand how structure, styling, and interactivity work together in production-ready projects. By the end, you will have a portfolio-ready project and a practical workflow for building modern web interfaces.",
+    "benefits": [
+      "Strong foundation in core web technologies",
+      "Project-based learning with practical assignments",
+      "Career-ready frontend development workflow"
+    ],
+    "courseLink": "https://example.com/courses/web-dev-mastery"
+  },
+  {
+    "id": "data-science-path",
+    "title": "Data Science & Analytics Path",
+    "category": "Data Science",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Start with Python essentials for data handling.",
+      "Analyze datasets using pandas and NumPy.",
+      "Visualize insights through clear data stories.",
+      "Learn statistics used in real data projects.",
+      "Build confidence with guided case studies."
+    ],
+    "details": "Designed for aspiring analysts and data scientists, this path teaches data wrangling, visualization, and insight extraction using modern Python tools. You will practice with realistic datasets and learn how to communicate findings clearly. The curriculum bridges theory and hands-on implementation so you can solve practical problems with confidence.",
+    "benefits": [
+      "Hands-on analytics projects with clean guidance",
+      "Interview-relevant data analysis techniques",
+      "Clear progression from beginner to intermediate"
+    ],
+    "courseLink": "https://example.com/courses/data-science-path"
+  },
+  {
+    "id": "system-design-pro",
+    "title": "System Design for Developers",
+    "category": "Software Engineering",
+    "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Understand scalable architecture fundamentals.",
+      "Design APIs, caching, and database layers.",
+      "Explore load balancing and fault tolerance.",
+      "Compare SQL and NoSQL decisions practically.",
+      "Prepare for system design interviews effectively."
+    ],
+    "details": "This course helps developers think in systems. You will learn how to design scalable services, make architecture tradeoffs, and justify technology choices for reliability and performance. With structured examples and diagrams, you will gain the confidence to discuss and implement robust backend systems.",
+    "benefits": [
+      "Solid framework for architecture decisions",
+      "Practical interview and production scenarios",
+      "Improved backend problem-solving skills"
+    ],
+    "courseLink": "https://example.com/courses/system-design-pro"
+  },
+  {
+    "id": "uiux-design-kit",
+    "title": "UI/UX Design Essentials",
+    "category": "Design",
+    "thumbnail": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Learn design principles used in modern products.",
+      "Build wireframes and clean user flows.",
+      "Create appealing interfaces with consistency.",
+      "Understand accessibility and user behavior.",
+      "Transform ideas into polished prototypes."
+    ],
+    "details": "Perfect for beginners and developers who want better design skills, this course explains UX thinking, interface composition, and user-first decision making. You will create practical design outputs and learn how to validate usability choices. The course equips you with a repeatable process for designing intuitive experiences.",
+    "benefits": [
+      "Stronger visual and interaction design skills",
+      "Better product thinking with user-centered approach",
+      "Reusable frameworks for UI consistency"
+    ],
+    "courseLink": "https://example.com/courses/uiux-design-kit"
+  },
+  {
+    "id": "vision-ias-foundation",
+    "title": "Vision IAS — IAS Foundation Course",
+    "category": "UPSC Foundation",
+    "thumbnail": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Ideal beginner roadmap for IAS and UPSC preparation.",
+      "Covers NCERT basics and concept-building for all subjects.",
+      "Includes current affairs orientation and answer writing start.",
+      "Builds discipline with structured study schedule guidance.",
+      "Helps aspirants move from confusion to clear preparation."
+    ],
+    "details": "Vision IAS Foundation Course is designed for fresh UPSC aspirants who need a complete beginner plan. The course focuses on conceptual clarity in Polity, History, Geography, Economy, and Environment while integrating current affairs from the start. It also introduces answer writing and strategy planning so students build a strong base for Prelims and Mains together.",
+    "benefits": [
+      "Strong conceptual base for GS subjects",
+      "Early integration of current affairs with static syllabus",
+      "Useful strategy framework for consistent preparation"
+    ],
+    "courseLink": "https://example.com/courses/vision-ias-foundation"
+  },
+  {
+    "id": "drishti-ias-foundation-batch",
+    "title": "Drishti IAS — IAS Foundation Batch",
+    "category": "UPSC Foundation",
+    "thumbnail": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Beginner-friendly approach with simplified topic explanations.",
+      "Focuses on core UPSC GS syllabus with language clarity.",
+      "Supports both conceptual understanding and exam orientation.",
+      "Provides topic-wise progression for better retention.",
+      "Helps students build confidence from day one."
+    ],
+    "details": "Drishti IAS Foundation Batch is known for structured and accessible learning, especially for beginners who are new to UPSC. The program provides complete General Studies coverage with emphasis on understanding difficult topics in a simple way. It gradually prepares students for objective and descriptive formats, making it a strong starting point for long-term exam readiness.",
+    "benefits": [
+      "Clear and simplified explanations for beginners",
+      "Balanced preparation for Prelims and Mains",
+      "Steady progression with syllabus-linked guidance"
+    ],
+    "courseLink": "https://example.com/courses/drishti-ias-foundation-batch"
+  },
+  {
+    "id": "next-ias-upsc-foundation",
+    "title": "NEXT IAS — UPSC Foundation Program",
+    "category": "UPSC Foundation",
+    "thumbnail": "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Comprehensive GS preparation track for first-time aspirants.",
+      "Builds fundamentals before moving to advanced difficulty.",
+      "Includes analysis-focused learning and current affairs linkage.",
+      "Improves note-making and revision planning habits.",
+      "Suitable for serious long-term UPSC aspirants."
+    ],
+    "details": "NEXT IAS UPSC Foundation Program offers a complete framework for beginners aiming to prepare in a disciplined and strategic way. The course develops basics thoroughly and connects static topics with contemporary issues. Students are trained to think analytically, revise smartly, and approach both Prelims and Mains with a strong conceptual and strategic foundation.",
+    "benefits": [
+      "Complete beginner-to-intermediate preparation pathway",
+      "Strong emphasis on analytical understanding",
+      "Better revision and note-making system"
+    ],
+    "courseLink": "https://example.com/courses/next-ias-upsc-foundation"
+  },
+  {
+    "id": "forumias-beginner-foundation",
+    "title": "ForumIAS — Beginner Foundation Course",
+    "category": "UPSC Foundation",
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Entry-level UPSC course with practical preparation strategy.",
+      "Covers GS basics with focus on exam relevance.",
+      "Encourages answer writing habits from early stages.",
+      "Combines topic clarity with focused study direction.",
+      "Helps avoid common beginner mistakes in preparation."
+    ],
+    "details": "ForumIAS Beginner Foundation Course is crafted for aspirants starting from scratch and needing a practical UPSC plan. The course emphasizes syllabus-first preparation, frequent reinforcement of basics, and early answer writing exposure. It supports students in building consistency, reducing preparation anxiety, and developing exam-oriented understanding step by step.",
+    "benefits": [
+      "Practical beginner strategy for UPSC journey",
+      "Early answer writing and exam orientation",
+      "Structured pace that improves consistency"
+    ],
+    "courseLink": "https://example.com/courses/forumias-beginner-foundation"
+  },
+  {
+    "id": "vajiram-ravi-gs-foundation",
+    "title": "Vajiram and Ravi — General Studies Foundation",
+    "category": "UPSC Foundation",
+    "thumbnail": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Classic GS foundation course for UPSC beginners.",
+      "Builds deep understanding across core static subjects.",
+      "Connects concepts with current exam trends and demands.",
+      "Supports long-term preparation with stable study framework.",
+      "Helps students develop confidence for Prelims and Mains."
+    ],
+    "details": "Vajiram and Ravi General Studies Foundation course provides a traditional and highly structured path for UPSC preparation. It focuses on core subject mastery, conceptual accuracy, and broad syllabus integration. The course also supports aspirants in developing answer quality, conceptual depth, and a reliable preparation routine for all exam stages.",
+    "benefits": [
+      "Deep GS subject foundation with structured teaching",
+      "Reliable long-term preparation framework",
+      "Improved conceptual and answer-writing confidence"
+    ],
+    "courseLink": "https://example.com/courses/vajiram-ravi-gs-foundation"
+  },
+  {
+    "id": "gs-foundation-course",
+    "title": "General Studies GS Foundation Course",
+    "category": "General Studies (GS)",
+    "thumbnail": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Build core GS fundamentals for UPSC from zero level.",
+      "Covers Polity, History, Geography, Economy and Environment.",
+      "Strengthens conceptual clarity before advanced preparation.",
+      "Includes beginner-friendly approach to current affairs linkage.",
+      "Designed for first-time aspirants needing a strong base."
+    ],
+    "details": "This GS Foundation Course is focused on building a reliable base in all major General Studies subjects. It helps aspirants understand concepts clearly, link static topics with current affairs, and create an organized preparation routine. The course is suitable for beginners who want a structured start for UPSC CSE.",
+    "benefits": [
+      "Strong GS concept clarity from beginner level",
+      "Balanced coverage of all major static subjects",
+      "Clear foundation for Prelims and Mains preparation"
+    ],
+    "courseLink": "https://example.com/courses/gs-foundation-course"
+  },
+  {
+    "id": "gs-prelims-course",
+    "title": "GS Prelims Course",
+    "category": "General Studies (GS)",
+    "thumbnail": "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Prelims-focused GS preparation with objective exam strategy.",
+      "Covers high-yield topics and MCQ-oriented concepts.",
+      "Improves elimination techniques and question-solving speed.",
+      "Supports revision planning for better score consistency.",
+      "Ideal for aspirants targeting Prelims qualification."
+    ],
+    "details": "GS Prelims Course is built for students who want exam-focused objective preparation. It emphasizes conceptual accuracy, practice-driven learning, and smart revision strategies. The course helps aspirants improve question handling, avoid traps, and boost confidence for the Prelims stage.",
+    "benefits": [
+      "Targeted Prelims objective preparation",
+      "Better MCQ solving and elimination methods",
+      "Improved revision efficiency and retention"
+    ],
+    "courseLink": "https://example.com/courses/gs-prelims-course"
+  },
+  {
+    "id": "gs-mains-course",
+    "title": "GS Mains Course",
+    "category": "General Studies (GS)",
+    "thumbnail": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Mains-specific GS preparation with answer writing focus.",
+      "Trains structure, content quality, and analytical depth.",
+      "Covers paper-wise themes and expected question trends.",
+      "Builds ability to write concise and impactful answers.",
+      "Useful for aspirants targeting higher Mains marks."
+    ],
+    "details": "GS Mains Course is designed to improve descriptive exam performance with strong content and writing practice. It helps aspirants present balanced arguments, use relevant examples, and manage time during paper writing. The course builds maturity in answer presentation across GS papers.",
+    "benefits": [
+      "Stronger answer writing structure and clarity",
+      "Paper-wise content enrichment for Mains",
+      "Improved analytical and presentation skills"
+    ],
+    "courseLink": "https://example.com/courses/gs-mains-course"
+  },
+  {
+    "id": "gs-prelims-mains-integrated",
+    "title": "GS Prelims + Mains Integrated Course",
+    "category": "General Studies (GS)",
+    "thumbnail": "https://images.unsplash.com/photo-1472289065668-ce650ac443d2?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Integrated GS plan for both Prelims and Mains stages.",
+      "Connects objective and descriptive preparation together.",
+      "Reduces duplication through unified syllabus strategy.",
+      "Helps manage time with stage-wise smart planning.",
+      "Best for aspirants wanting one complete GS roadmap."
+    ],
+    "details": "This integrated GS course combines Prelims and Mains preparation in one continuous strategy. It helps aspirants build concepts once and apply them effectively across objective and descriptive formats. The course is highly useful for students who want a single, efficient, and exam-aligned preparation pathway.",
+    "benefits": [
+      "Unified approach for both exam stages",
+      "Saves time with integrated syllabus coverage",
+      "Improves transition from Prelims to Mains"
+    ],
+    "courseLink": "https://example.com/courses/gs-prelims-mains-integrated"
+  },
+  {
+    "id": "complete-upsc-gs-course",
+    "title": "Complete UPSC GS Course",
+    "category": "General Studies (GS)",
+    "thumbnail": "https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "All-in-one GS coverage for full UPSC preparation journey.",
+      "Comprehensive approach across static and current topics.",
+      "Supports both beginner and intermediate aspirants.",
+      "Includes strategy, revision, and answer orientation.",
+      "Delivers complete GS preparation in one structured course."
+    ],
+    "details": "Complete UPSC GS Course provides end-to-end General Studies coverage with conceptual learning, current affairs integration, and exam-focused strategy. It is designed for aspirants who want a full roadmap without switching between multiple fragmented resources. The course builds consistency and confidence for long-term UPSC preparation.",
+    "benefits": [
+      "Complete GS roadmap in one place",
+      "Strong blend of concept and exam orientation",
+      "Reliable long-term preparation support"
+    ],
+    "courseLink": "https://example.com/courses/complete-upsc-gs-course"
+  },
+  {
+    "id": "upsc-prelims-crash-course",
+    "title": "UPSC Prelims Crash Course",
+    "category": "Prelims Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Fast-track revision for UPSC Prelims in limited time.",
+      "Focuses on high-priority topics and scoring areas.",
+      "Covers quick concept refresh with exam-focused approach.",
+      "Improves confidence through targeted practice sessions.",
+      "Best suited for last-mile Prelims preparation."
+    ],
+    "details": "UPSC Prelims Crash Course is designed for aspirants who need intensive and strategic preparation close to the exam. It emphasizes high-yield topics, concept revision, and smart question-solving methods to maximize performance within limited time.",
+    "benefits": [
+      "Quick and focused Prelims readiness",
+      "High-yield topic prioritization",
+      "Better exam-time confidence"
+    ],
+    "courseLink": "https://example.com/courses/upsc-prelims-crash-course"
+  },
+  {
+    "id": "csat-course",
+    "title": "CSAT Course",
+    "category": "Prelims Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1456518563096-0ff5ee08204e?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Dedicated CSAT preparation for qualifying marks.",
+      "Covers comprehension, reasoning, and aptitude systematically.",
+      "Improves speed and accuracy with guided practice.",
+      "Builds confidence for tricky problem-solving questions.",
+      "Ideal for non-maths and repeat aspirants."
+    ],
+    "details": "This CSAT Course helps aspirants prepare effectively for Paper-II with strong focus on comprehension, logical reasoning, and quantitative aptitude. It provides practical shortcuts, topic clarity, and test practice to ensure safe qualification.",
+    "benefits": [
+      "Stronger CSAT fundamentals and strategy",
+      "Faster solving with improved accuracy",
+      "Reliable qualifying score preparation"
+    ],
+    "courseLink": "https://example.com/courses/csat-course"
+  },
+  {
+    "id": "current-affairs-course",
+    "title": "Current Affairs Course",
+    "category": "Prelims Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Structured current affairs coverage for UPSC Prelims.",
+      "Links news events with static syllabus topics.",
+      "Highlights important facts, themes, and analysis points.",
+      "Supports monthly and yearly revision strategy.",
+      "Helps improve dynamic portion performance."
+    ],
+    "details": "Current Affairs Course is built to make dynamic syllabus preparation simple and organized. It connects major national and international events with UPSC relevance, helping aspirants retain and revise important developments in a systematic way.",
+    "benefits": [
+      "Clear current affairs relevance mapping",
+      "Better retention through structured revision",
+      "Improved dynamic GS score potential"
+    ],
+    "courseLink": "https://example.com/courses/current-affairs-course"
+  },
+  {
+    "id": "prelims-test-series",
+    "title": "Prelims Test Series",
+    "category": "Prelims Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Exam-like mock tests for realistic Prelims practice.",
+      "Covers full syllabus with sectional and full-length tests.",
+      "Identifies weak areas through performance tracking.",
+      "Improves time management and question selection skills.",
+      "Builds exam temperament before actual attempt."
+    ],
+    "details": "Prelims Test Series provides a simulation-based preparation environment with quality questions and detailed evaluation. It helps aspirants analyze mistakes, improve strategy, and enhance consistency under timed exam conditions.",
+    "benefits": [
+      "Real exam simulation practice",
+      "Performance analytics and improvement tracking",
+      "Stronger exam temperament and consistency"
+    ],
+    "courseLink": "https://example.com/courses/prelims-test-series"
+  },
+  {
+    "id": "ncert-foundation-course",
+    "title": "NCERT Foundation Course",
+    "category": "Prelims Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "NCERT-first approach for strong UPSC fundamentals.",
+      "Covers key classes and subjects with concept clarity.",
+      "Builds base for both Prelims and advanced GS studies.",
+      "Simplifies complex topics through structured guidance.",
+      "Best starting point for beginners and repeaters."
+    ],
+    "details": "NCERT Foundation Course is designed to help aspirants master the most important source base for UPSC. It builds conceptual clarity across core subjects and creates a dependable foundation before moving to advanced reference books and higher-level preparation.",
+    "benefits": [
+      "Strong source-based conceptual foundation",
+      "Better transition to advanced UPSC content",
+      "Reduced confusion in early preparation phase"
+    ],
+    "courseLink": "https://example.com/courses/ncert-foundation-course"
+  },
+  {
+    "id": "mains-answer-writing-course",
+    "title": "Mains Answer Writing Course",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Dedicated training for UPSC Mains answer writing quality.",
+      "Improves structure, flow, and argument presentation.",
+      "Teaches intro-body-conclusion format with clarity.",
+      "Builds speed for writing quality answers in time.",
+      "Ideal for boosting Mains marks consistently."
+    ],
+    "details": "Mains Answer Writing Course is designed to improve content presentation, structure, and analytical clarity in UPSC descriptive papers. It helps aspirants write precise, balanced, and scoring answers under exam conditions.",
+    "benefits": [
+      "Better answer structure and readability",
+      "Improved writing speed and time management",
+      "Higher scoring potential in GS papers"
+    ],
+    "courseLink": "https://example.com/courses/mains-answer-writing-course"
+  },
+  {
+    "id": "essay-writing-course",
+    "title": "Essay Writing Course",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Focused preparation for UPSC Essay paper excellence.",
+      "Develops idea generation and logical essay flow.",
+      "Covers philosophical and issue-based essay approaches.",
+      "Improves language clarity and impactful expression.",
+      "Supports high-scoring essay strategy and practice."
+    ],
+    "details": "Essay Writing Course helps aspirants craft well-structured and thoughtful essays with coherent arguments and relevant examples. It trains students to write balanced, creative, and exam-appropriate essays with confidence.",
+    "benefits": [
+      "Stronger idea organization and expression",
+      "Better essay structure and coherence",
+      "Improved scoring in Essay paper"
+    ],
+    "courseLink": "https://example.com/courses/essay-writing-course"
+  },
+  {
+    "id": "ethics-gs4-course",
+    "title": "Ethics GS4 Course",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Complete preparation for Ethics, Integrity and Aptitude.",
+      "Covers theory plus practical case study solving methods.",
+      "Builds conceptual clarity on values and governance ethics.",
+      "Improves answer quality using examples and frameworks.",
+      "Essential for GS4 score improvement in Mains."
+    ],
+    "details": "Ethics GS4 Course provides concept-based and case-study-based preparation for UPSC Mains GS Paper 4. It helps aspirants build ethical reasoning, practical judgment, and clear answer frameworks for better marks.",
+    "benefits": [
+      "Clear GS4 concepts with real-life relevance",
+      "Better case study solving approach",
+      "Improved answer framework and scoring"
+    ],
+    "courseLink": "https://example.com/courses/ethics-gs4-course"
+  },
+  {
+    "id": "mains-test-series",
+    "title": "Mains Test Series",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Simulated UPSC Mains tests for exam-ready practice.",
+      "Includes sectional and full-length descriptive tests.",
+      "Identifies weak areas through feedback and evaluation.",
+      "Improves presentation quality under time pressure.",
+      "Strengthens confidence before final Mains attempt."
+    ],
+    "details": "Mains Test Series offers realistic descriptive test practice with quality evaluation and feedback. It helps aspirants improve structure, depth, and timing while building consistency for actual Mains performance.",
+    "benefits": [
+      "Exam-like practice with detailed feedback",
+      "Improved time and answer management",
+      "Better consistency in descriptive performance"
+    ],
+    "courseLink": "https://example.com/courses/mains-test-series"
+  },
+  {
+    "id": "optional-subject-course",
+    "title": "Optional Subject Course",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Focused preparation for UPSC Optional subject mastery.",
+      "Covers full syllabus with depth and conceptual precision.",
+      "Supports answer writing tailored to optional papers.",
+      "Guides topic prioritization and revision strategy.",
+      "Helps maximize optional marks in Mains."
+    ],
+    "details": "Optional Subject Course provides deep and exam-focused preparation for UPSC optional papers. It helps aspirants build strong command over syllabus topics, improve answer quality, and develop a high-scoring optional strategy.",
+    "benefits": [
+      "Deep syllabus coverage with clarity",
+      "Optional-specific answer writing improvement",
+      "Higher scoring strategy for Mains optional"
+    ],
+    "courseLink": "https://example.com/courses/optional-subject-course"
+  },
+  {
+    "id": "geography-optional-course",
+    "title": "Geography Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Comprehensive Geography Optional coverage for UPSC Mains.",
+      "Builds conceptual clarity in physical and human geography.",
+      "Includes mapping practice and diagram-based presentation.",
+      "Improves answer structure with geo-linked examples.",
+      "Supports score maximization in optional papers."
+    ],
+    "details": "Geography Optional course provides full syllabus preparation with conceptual depth, map-based understanding, and writing strategy. It helps aspirants present analytical and well-structured answers for both Paper I and Paper II.",
+    "benefits": [
+      "Strong map and concept integration",
+      "Better analytical answer writing",
+      "Complete optional syllabus strategy"
+    ],
+    "courseLink": "https://example.com/courses/geography-optional-course"
+  },
+  {
+    "id": "sociology-optional-course",
+    "title": "Sociology Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Structured Sociology Optional preparation for UPSC Mains.",
+      "Covers thinkers, theories, and Indian society topics.",
+      "Develops sociological perspective in answer writing.",
+      "Links static content with contemporary examples.",
+      "Useful for concise, high-quality optional answers."
+    ],
+    "details": "Sociology Optional course focuses on paper-wise syllabus completion with conceptual clarity and answer enrichment. It trains aspirants to apply sociological theories in current contexts for better scoring responses.",
+    "benefits": [
+      "Clear understanding of thinkers and theories",
+      "Better answer enrichment with examples",
+      "Paper-wise strategy for higher marks"
+    ],
+    "courseLink": "https://example.com/courses/sociology-optional-course"
+  },
+  {
+    "id": "political-science-optional-course",
+    "title": "Political Science Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1461360228754-6e81c478b882?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Complete Political Science optional prep for Mains.",
+      "Covers political theory, Indian politics and IR.",
+      "Improves conceptual and comparative analysis writing.",
+      "Integrates current affairs with optional syllabus.",
+      "Strong choice for GS and optional overlap benefit."
+    ],
+    "details": "Political Science Optional course covers both paper dimensions with strong emphasis on theory, governance, and international relations. It helps aspirants write balanced, contemporary, and scoring answers.",
+    "benefits": [
+      "Strong overlap with GS and essay",
+      "Improved IR and governance answer depth",
+      "Contemporary examples for score enhancement"
+    ],
+    "courseLink": "https://example.com/courses/political-science-optional-course"
+  },
+  {
+    "id": "public-administration-optional-course",
+    "title": "Public Administration Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Paper-wise preparation for Public Administration optional.",
+      "Covers administrative thinkers and governance models.",
+      "Focuses on practical administration and case examples.",
+      "Helps build concise and relevant answer writing style.",
+      "Great for governance-oriented aspirants."
+    ],
+    "details": "Public Administration Optional course provides conceptual and applied understanding across both papers. It helps aspirants present administrative theory with practical governance relevance in an exam-friendly format.",
+    "benefits": [
+      "Strong conceptual + applied administration approach",
+      "Effective case-study-based answer writing",
+      "Better governance linkage in responses"
+    ],
+    "courseLink": "https://example.com/courses/public-administration-optional-course"
+  },
+  {
+    "id": "history-optional-course",
+    "title": "History Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Detailed History Optional coverage for UPSC Mains.",
+      "Includes ancient, medieval, modern, and world history.",
+      "Builds chronology clarity and historiography approach.",
+      "Improves factual precision with analytical writing.",
+      "Helps aspirants write rich, balanced historical answers."
+    ],
+    "details": "History Optional course offers a full-spectrum syllabus approach with timelines, themes, and historiographical interpretation. It supports aspirants in producing content-rich and well-argued answers for both papers.",
+    "benefits": [
+      "Comprehensive era-wise coverage",
+      "Better timeline and theme retention",
+      "Higher-quality analytical history answers"
+    ],
+    "courseLink": "https://example.com/courses/history-optional-course"
+  },
+  {
+    "id": "anthropology-optional-course",
+    "title": "Anthropology Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1532634726-8b9fb99825c0?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Focused Anthropology optional prep for UPSC Mains.",
+      "Covers socio-cultural, biological and Indian anthropology.",
+      "Simplifies theories with diagrams and flowchart methods.",
+      "Supports concise and scientific answer presentation.",
+      "Popular optional with high-scoring potential."
+    ],
+    "details": "Anthropology Optional course is designed for systematic syllabus completion with clear conceptual explanation and answer-writing techniques. It helps aspirants handle theory and application effectively across both papers.",
+    "benefits": [
+      "Crisp theory coverage with visual presentation",
+      "Balanced prep for both papers",
+      "Scoring-oriented writing strategy"
+    ],
+    "courseLink": "https://example.com/courses/anthropology-optional-course"
+  },
+  {
+    "id": "philosophy-optional-course",
+    "title": "Philosophy Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Complete Philosophy optional training for UPSC Mains.",
+      "Covers western and Indian philosophy thinkers clearly.",
+      "Builds logical argumentation for descriptive answers.",
+      "Helps in writing precise and coherent philosophical responses.",
+      "Good optional for concise and conceptual learners."
+    ],
+    "details": "Philosophy Optional course provides paper-wise conceptual preparation with emphasis on thinker comparison and argument clarity. It helps aspirants write structured, logical, and mature answers with better scoring depth.",
+    "benefits": [
+      "Clear thinker and school-wise understanding",
+      "Improved argument quality in answers",
+      "Strong conceptual writing approach"
+    ],
+    "courseLink": "https://example.com/courses/philosophy-optional-course"
+  },
+  {
+    "id": "economics-optional-course",
+    "title": "Economics Optional",
+    "category": "Mains Preparation",
+    "thumbnail": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80",
+    "shortDescription": [
+      "Comprehensive Economics optional prep for UPSC Mains.",
+      "Covers micro, macro, international and Indian economy.",
+      "Strengthens analytical and graph-based answer writing.",
+      "Builds numerical and theoretical conceptual clarity.",
+      "Useful for aspirants with economics background."
+    ],
+    "details": "Economics Optional course provides structured preparation across core economic theory and applied topics. It helps aspirants develop analytical precision, graph usage, and policy-linked writing required for high-scoring optional answers.",
+    "benefits": [
+      "Theory + application integrated preparation",
+      "Improved graph and analytical presentation",
+      "Paper-wise scoring strategy for economics optional"
+    ],
+    "courseLink": "https://example.com/courses/economics-optional-course"
+  }
+]

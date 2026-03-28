@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="login">
+  <header class="topbar glass">
+    <a href="index.html" class="brand"><img src="images/coursehub_round.png" alt="CourseHub logo" class="brand-logo" /><span>CourseHub</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="center-wrap">
+    <form id="loginForm" class="auth-card glass">
+      <h1>Login</h1>
+      <p>Login to access all courses.</p>
+
+      <label>Email</label>
+      <input type="email" name="email" placeholder="Enter your email" required />
+
+      <label>Password</label>
+      <input type="password" name="password" placeholder="Enter your password" required />
+
+      <button type="submit" class="btn">Login</button>
+      <p class="helper">No account yet? <a href="signup.html">Create one</a></p>
+      <p id="loginMessage" class="status"></p>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

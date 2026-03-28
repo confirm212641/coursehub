@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | CourseHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="admin">
+  <header class="topbar glass">
+    <a href="index.html" class="brand"><img src="images/coursehub_round.png" alt="CourseHub logo" class="brand-logo" /><span>CourseHub</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="admin.html" class="active">Admin</a>
+      <button class="btn btn-small btn-ghost" id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="section admin-wrap">
+    <section id="adminManagePanel">
+      <div class="section-head">
+        <h1>Admin Dashboard</h1>
+        <p>Add, edit, and remove courses from the platform.</p>
+      </div>
+
+      <div class="admin-grid">
+        <form id="adminCourseForm" class="glass admin-form">
+          <input type="hidden" name="courseId" />
+
+          <label>Course Title</label>
+          <input type="text" name="title" required />
+
+          <label>Category</label>
+          <input type="text" name="category" required />
+
+          <label>Thumbnail URL</label>
+          <input type="url" name="thumbnail" required />
+
+          <label>Short Description (minimum 5 lines)</label>
+          <textarea name="shortDescription" rows="6" required></textarea>
+
+          <label>Detailed Explanation</label>
+          <textarea name="details" rows="5" required></textarea>
+
+          <label>Benefits (one per line)</label>
+          <textarea name="benefits" rows="4" required></textarea>
+
+          <label>Course Link</label>
+          <input type="url" name="courseLink" required />
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Save Course</button>
+            <button class="btn btn-ghost" id="cancelEditBtn" type="button">Clear</button>
+          </div>
+        </form>
+
+        <div class="glass admin-table-wrap">
+          <h3>Existing Courses</h3>
+          <div class="table-scroll">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Link</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminCoursesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p id="adminStatus" class="status"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | StudyBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="courses">
+  <header class="topbar glass">
+    <a href="index.html" class="brand"><img src="images/coursehub_round.png" alt="CourseHub logo" class="brand-logo" /><span>CourseHub</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="admin.html">Admin</a>
+      <button class="btn btn-small btn-ghost" id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="section-head with-controls">
+      <div>
+        <h1>Explore Courses</h1>
+        <p>Pick a course and get access in seconds.</p>
+      </div>
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search courses..." />
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+    </div>
+    <div id="coursesGrid" class="courses-grid"></div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
